@@ -1,48 +1,149 @@
-#profile
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Your Name - Portfolio</title>
-    <style>
-        body { font-family: Arial; margin: 40px; }
-        h1 { color: #2c3e50; }
-        section { margin-bottom: 30px; }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gracy Selusthin | ADAS Engineer</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    background: #0f172a;
+    color: #e2e8f0;
+}
+header {
+    text-align: center;
+    padding: 60px 20px;
+    background: linear-gradient(135deg, #1e293b, #0f172a);
+}
+h1 { font-size: 2.5rem; margin-bottom: 10px; }
+h2 { color: #38bdf8; }
+section {
+    max-width: 1000px;
+    margin: auto;
+    padding: 40px 20px;
+}
+.card {
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+a {
+    color: #38bdf8;
+    text-decoration: none;
+}
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #38bdf8;
+    color: #0f172a;
+    border-radius: 8px;
+    margin-top: 10px;
+}
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #020617;
+}
+</style>
 </head>
 <body>
 
-<h1>Your Name</h1>
-<p>Embedded Software Engineer | ADAS | Automotive</p>
+<header>
+    <h1>Gracy Selusthin A</h1>
+    <p>ADAS Software Engineer | Sensor Fusion | Embedded Systems</p>
+    <p>Southlyon,Michigan | gracyprincy19@gmail.com | 248-759-6491</p>
+    <a class="btn" href="#contact">Contact Me</a>
+</header>
 
 <section>
-<h2>About Me</h2>
-<p>4+ years of experience in embedded systems and ADAS development.</p>
+    <h2>About Me</h2>
+    <div class="card">
+        <p>Experienced ADAS Software Engineer with 4+ years of expertise in perception algorithm development using C++ for multi-sensor fusion (Ultrasonic, IMU, Camera). Skilled in real-time vehicle integration, ROS2, OpenCV, and ISO 26262 compliant systems.</p>
+    </div>
 </section>
 
 <section>
-<h2>Resume</h2>
-<a href="resume.pdf" download>Download Resume</a>
+    <h2>Professional Experience</h2>
+    <div class="card">
+        <h3>Forvia North America</h3>
+        <p><strong>ADAS Software Engineer (2022 - 2025)</strong></p>
+        <ul>
+            <li>Developed perception algorithms using ROS2 and C++</li>
+            <li>Implemented EKF/UKF for sensor fusion</li>
+            <li>Integrated ultrasonic and camera data using OpenCV</li>
+            <li>Led CAN communication and vehicle testing</li>
+            <li>Designed GUI tools and calibration systems</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h3>Faurecia Clarion Electronics</h3>
+        <p><strong>System Engineering Intern (2021 - 2022)</strong></p>
+        <ul>
+            <li>Worked on ADAS Auto Park testing</li>
+            <li>Managed requirements using Jira</li>
+            <li>Built compliance matrix for Stellantis</li>
+        </ul>
+    </div>
 </section>
 
 <section>
-<h2>Projects</h2>
-<ul>
-<li>Lane Change Assist using Simulink</li>
-<li>Sensor Data Processing in Python</li>
-<li>Embedded Firmware Development</li>
-</ul>
+    <h2>Projects</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>Sensor Fusion System</h3>
+            <p>Multi-object detection and tracking using ultrasonic and camera sensors with EKF.</p>
+        </div>
+        <div class="card">
+            <h3>LiDAR SLAM</h3>
+            <p>3D localization using ROS2, EKF, GNSS, and IMU in Gazebo.</p>
+        </div>
+        <div class="card">
+            <h3>Radar IMU Detection</h3>
+            <p>Developed towing, shock detection using STM32 and MEMS sensors.</p>
+        </div>
+    </div>
 </section>
 
 <section>
-<h2>Education</h2>
-<p>Your Degree, University</p>
+    <h2>Skills</h2>
+    <div class="card">
+        <p><strong>Programming:</strong> C, C++, MATLAB</p>
+        <p><strong>Tools:</strong> ROS2, OpenCV, Gazebo, CANalyzer</p>
+        <p><strong>Hardware:</strong> STM32, Sensors, CAN/LIN</p>
+        <p><strong>Standards:</strong> ISO 26262, ASPICE</p>
+    </div>
 </section>
 
 <section>
-<h2>Contact</h2>
-<p>Email: your@email.com</p>
-<p>LinkedIn: your-linkedin-url</p>
+    <h2>Education</h2>
+    <div class="card">
+        <p>MS in Electrical & Computer Engineering - Oakland University</p>
+        <p>BE in Electronics & Communication - Anna University</p>
+    </div>
 </section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <div class="card">
+        <p>Email: gracyprincy19@gmail.com</p>
+        <p>Phone: 248-759-6491</p>
+        <p><a href="https://www.linkedin.com/in/gracy-selusthin-20214016b/" target="_blank">LinkedIn Profile</a></p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Gracy Selusthin</p>
+</footer>
 
 </body>
 </html>
